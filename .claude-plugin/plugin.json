@@ -1,0 +1,14 @@
+{
+  "name": "agent-notify",
+  "version": "0.1.0",
+  "description": "Windows notifications when Claude Code is done, needs approval, asks a question or stops with an error. Click one to go back to the project. No network access, no dependencies.",
+  "author": {
+    "name": "agent-notify contributors"
+  },
+  "license": "MIT",
+  "keywords": ["windows", "notifications", "hooks", "desktop"],
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": []
+  }
+}

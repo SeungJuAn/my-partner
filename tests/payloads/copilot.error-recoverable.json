@@ -1,0 +1,11 @@
+{
+  "sessionId": "8d1f0c2e-5b7a-4a52-9a3e-2f6f0c1d9b11",
+  "timestamp": 1764201234567,
+  "cwd": "C:\\work\\demo",
+  "error": {
+    "message": "Timeout, retrying",
+    "name": "Error"
+  },
+  "errorContext": "model_call",
+  "recoverable": true
+}

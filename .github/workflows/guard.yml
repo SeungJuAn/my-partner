@@ -1,0 +1,26 @@
+name: guard
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: windows-latest
+    steps:
+      # Pinned to a full commit SHA; Dependabot proposes updates.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Safety check (tools/guard.ps1)
+        shell: powershell
+        run: .\tools\guard.ps1
+      - name: Adapter tests (tools/test.ps1)
+        shell: powershell
+        run: .\tools\test.ps1
+      - name: Install and uninstall tests (tools/test-install.ps1)
+        shell: powershell
+        run: .\tools\test-install.ps1

@@ -1,0 +1,10 @@
+{
+  "hook_event_name": "PromptSubmit",
+  "hook_type": "PromptSubmit",
+  "cwd": "C:\\work\\demo",
+  "conversation_id": "conv-xyz789",
+  "workspace_roots": [
+    "C:\\work\\demo"
+  ],
+  "user_prompt": "Fix the tests"
+}

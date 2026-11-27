@@ -1,0 +1,75 @@
+name: Bug report
+description: Something does not work the way the README says.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report.
+        **Security problems:** do not post them here. Use the Security tab → Report a vulnerability.
+        Before you paste logs or settings, remove anything you would not post in public (user names, project paths, tokens).
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool
+      multiple: true
+      options:
+        - Claude Code (VS Code extension)
+        - Claude Code (CLI)
+        - Codex
+        - GitHub Copilot CLI
+        - VS Code agent mode (Copilot)
+        - Cursor
+        - Gemini CLI
+        - Qwen Code
+        - Factory Droid
+        - Cline
+        - Auggie
+        - Devin
+        - Continue
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: toolversion
+    attributes:
+      label: Tool version
+      placeholder: "for example: Claude Code 2.1.300"
+  - type: dropdown
+    id: install
+    attributes:
+      label: Installed with
+      options:
+        - install.ps1
+        - Claude Code plugin
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: agent-notify version
+      placeholder: v0.1.0, or a commit
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Run `winver`.
+      placeholder: Windows 11 24H2
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead. Which event was it (done, approval, question, error)?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I installed from the official repository.
+          required: true
+        - label: Only one thing announces the event (not the plugin and the script together, and not the tool's own notifications).
+          required: true

@@ -1,0 +1,4 @@
+# Store and check out every file byte for byte: no line-ending conversion.
+# Release hashes and script signatures then match on every machine, and the
+# UTF-8 BOM of the PowerShell scripts is kept.
+* -text

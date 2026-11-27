@@ -1,0 +1,14 @@
+{
+  "name": "agent-notify",
+  "description": "Windows notifications for AI coding agents.",
+  "owner": {
+    "name": "agent-notify contributors"
+  },
+  "plugins": [
+    {
+      "name": "agent-notify",
+      "source": "./",
+      "description": "Windows notifications for Claude Code: done, approval, question, error."
+    }
+  ]
+}

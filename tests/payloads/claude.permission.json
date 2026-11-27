@@ -1,0 +1,11 @@
+{
+  "session_id": "8d1f0c2e-5b7a-4a52-9a3e-2f6f0c1d9b11",
+  "transcript_path": "C:\\Users\\me\\.claude\\projects\\demo\\8d1f0c2e.jsonl",
+  "cwd": "C:\\work\\demo",
+  "hook_event_name": "PermissionRequest",
+  "permission_mode": "default",
+  "tool_name": "Bash",
+  "tool_input": {
+    "command": "deploy --token sk-SECRET123 --to prod"
+  }
+}

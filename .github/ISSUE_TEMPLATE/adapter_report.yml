@@ -1,0 +1,54 @@
+name: Adapter report
+description: Tell us how an adapter behaved with the real tool. Most have only been tested with sample inputs.
+labels: [adapter]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is the most useful report you can send. "It works" is as welcome as "it does not".
+        Before you paste anything, remove what you would not post in public (user names, project paths, tokens).
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool
+      options:
+        - Codex
+        - GitHub Copilot CLI
+        - VS Code agent mode (Copilot)
+        - Cursor
+        - Gemini CLI
+        - Qwen Code
+        - Factory Droid
+        - Cline
+        - Auggie
+        - Devin
+        - Continue
+        - Claude Code
+    validations:
+      required: true
+  - type: input
+    id: toolversion
+    attributes:
+      label: Tool version
+    validations:
+      required: true
+  - type: checkboxes
+    id: events
+    attributes:
+      label: Which notifications arrived?
+      options:
+        - label: Done
+        - label: Needs approval
+        - label: Question
+        - label: Error
+  - type: textarea
+    id: notes
+    attributes:
+      label: What did not work, or anything odd
+      description: A missing notification, a double one, text that should not be there, a slow prompt, a message from the tool about the hook.
+  - type: textarea
+    id: payload
+    attributes:
+      label: Hook input, if you can get it
+      description: The JSON the tool gave the hook, with private parts replaced. It lets us fix the adapter and add a test.
+      render: json

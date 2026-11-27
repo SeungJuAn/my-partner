@@ -1,0 +1,10 @@
+{
+  "session_id": "8d1f0c2e-5b7a-4a52-9a3e-2f6f0c1d9b11",
+  "transcript_path": "...",
+  "cwd": "C:\\work\\demo",
+  "hook_event_name": "StopFailure",
+  "timestamp": "2026-11-27T01:02:03.456Z",
+  "error": "rate_limit",
+  "error_details": "429",
+  "last_assistant_message": ""
+}

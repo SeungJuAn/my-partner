@@ -1,0 +1,9 @@
+{
+  "session_id": "8d1f0c2e-5b7a-4a52-9a3e-2f6f0c1d9b11",
+  "transcript_path": "C:\\Users\\me\\.codex\\sessions\\2026\\11\\27\\rollout-8d1f0c2e.jsonl",
+  "cwd": "C:\\work\\demo",
+  "hook_event_name": "UserPromptSubmit",
+  "model": "gpt-5.2-codex",
+  "turn_id": "turn-1",
+  "prompt": "Add the endpoint."
+}

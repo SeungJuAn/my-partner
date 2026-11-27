@@ -1,0 +1,20 @@
+{
+  "clineVersion": "4.1.27",
+  "hookName": "TaskComplete",
+  "timestamp": "1764201234567",
+  "taskId": "1764201230000",
+  "workspaceRoots": [
+    "C:\\work\\demo"
+  ],
+  "userId": "u1",
+  "model": {
+    "provider": "anthropic",
+    "slug": "claude"
+  },
+  "taskComplete": {
+    "taskMetadata": {
+      "taskId": "1764201230000",
+      "result": "Added the login page."
+    }
+  }
+}

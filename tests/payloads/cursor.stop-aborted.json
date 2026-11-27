@@ -1,0 +1,14 @@
+{
+  "conversation_id": "8d1f0c2e-5b7a-4a52-9a3e-2f6f0c1d9b11",
+  "generation_id": "gen-1",
+  "model": "auto",
+  "hook_event_name": "stop",
+  "cursor_version": "3.0.16",
+  "workspace_roots": [
+    "C:\\work\\demo"
+  ],
+  "user_email": null,
+  "transcript_path": null,
+  "status": "aborted",
+  "loop_count": 0
+}

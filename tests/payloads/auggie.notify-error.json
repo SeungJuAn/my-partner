@@ -1,0 +1,11 @@
+{
+  "hook_event_name": "Notification",
+  "hook_type": "Notification",
+  "cwd": "C:\\work\\demo",
+  "conversation_id": "conv-xyz789",
+  "workspace_roots": [
+    "C:\\work\\demo"
+  ],
+  "notification_type": "error",
+  "notification_message": "Tool crashed"
+}

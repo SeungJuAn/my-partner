@@ -1,0 +1,30 @@
+name: Feature request
+description: An idea that would make agent-notify more useful.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What gets in your way today? Describe the situation, not the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How should it work?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Other ways you considered
+  - type: checkboxes
+    id: fit
+    attributes:
+      label: Fit
+      description: agent-notify stays small, offline and without dependencies.
+      options:
+        - label: The idea needs no network access, no downloads and no new dependencies.
+          required: true

@@ -1,0 +1,10 @@
+{
+  "hook_event_name": "Stop",
+  "hook_type": "Stop",
+  "cwd": "C:\\work\\demo",
+  "conversation_id": "conv-xyz789",
+  "workspace_roots": [
+    "C:\\work\\demo"
+  ],
+  "agent_stop_cause": "interrupted"
+}

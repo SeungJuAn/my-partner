@@ -1,0 +1,8 @@
+{
+  "session_id": "not-a-session-id",
+  "transcript_path": "C:\\Users\\me\\.claude\\projects\\demo\\8d1f0c2e.jsonl",
+  "cwd": "C:\\work\\demo",
+  "hook_event_name": "Stop",
+  "permission_mode": "default",
+  "last_assistant_message": "Done."
+}

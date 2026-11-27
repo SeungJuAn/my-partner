@@ -1,0 +1,9 @@
+{
+  "sessionId": "8d1f0c2e-5b7a-4a52-9a3e-2f6f0c1d9b11",
+  "timestamp": 1764201234567,
+  "cwd": "C:\\work\\demo",
+  "hook_event_name": "Notification",
+  "message": "Run deploy --token sk-SECRET123?",
+  "title": "Permission needed",
+  "notification_type": "permission_prompt"
+}

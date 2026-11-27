@@ -1,0 +1,5 @@
+# Backups and logs written by install.ps1 / logo.ps1 when testing in place
+*.bak
+*.log
+# Generated per release (tools/hash.ps1) and attached to the release
+SHA256SUMS.txt

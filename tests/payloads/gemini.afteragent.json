@@ -1,0 +1,10 @@
+{
+  "session_id": "8d1f0c2e-5b7a-4a52-9a3e-2f6f0c1d9b11",
+  "transcript_path": "C:\\Users\\me\\.gemini\\tmp\\s.json",
+  "cwd": "C:\\work\\demo",
+  "hook_event_name": "AfterAgent",
+  "timestamp": "2026-11-27T01:02:03.456Z",
+  "prompt": "Fix the tests",
+  "prompt_response": "Fixed two failing tests.",
+  "stop_hook_active": false
+}
